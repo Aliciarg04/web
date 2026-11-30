@@ -68,7 +68,7 @@ ul{margin:.3rem 0 .6rem;padding-left:1.2rem} li{margin-bottom:.35rem} li::marker
 .about{display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start}
 .postal{width:150px;background:#fff;padding:.5rem .5rem .3rem;border-radius:6px;box-shadow:0 6px 16px rgba(46,42,59,.15);transform:rotate(4deg);text-align:center;position:relative}
 .postal::before{content:"";position:absolute;top:-9px;left:40%;width:46px;height:16px;background:rgba(168,230,218,.85);transform:rotate(-6deg)}
-.postal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:4px}
+.postal img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;display:block;border-radius:4px}
 .postal span{font-family:var(--hand);font-size:1.15rem;color:#2E2A3B;font-weight:700}
 .lang-row{display:flex;justify-content:space-between;gap:.5rem;margin-bottom:.45rem;font-weight:800}
 .lang-row span:last-child{color:var(--ink-soft);font-weight:400;font-family:var(--mono);font-size:.78rem}
