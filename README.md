@@ -2,7 +2,7 @@
 
 Mi web personal: **[aliciaruiz.dev](https://aliciaruiz.dev)**
 
-Estudiante del Doble Grado en ADE e Ingeniería Informática (mención en Ingeniería de Computadores) en la Universidad de Granada. En la web reúno mi CV, mis proyectos y algunas notas de lo que voy aprendiendo.
+Estudiante del Doble Grado en ADE e Ingeniería Informática (mención en Ingeniería de Computadores) en la Universidad de Granada. En la web reúno mi CV y mis proyectos, tanto de negocio como de tecnología.
 
 📄 [Descargar el CV en PDF](https://aliciaruiz.dev/CV_Alicia_Ruiz_Gomez.pdf)
 
@@ -12,7 +12,6 @@ Estudiante del Doble Grado en ADE e Ingeniería Informática (mención en Ingeni
 | --- | --- |
 | [Inicio](https://aliciaruiz.dev/) | Sobre mí, habilidades, formación, experiencia, proyectos e idiomas |
 | [Proyectos](https://aliciaruiz.dev/proyectos.html) | Detalle de cada proyecto: qué es, cómo lo hice y con qué |
-| [Blog](https://aliciaruiz.dev/blog.html) | Notas de lo que voy aprendiendo |
 | [Contacto](https://aliciaruiz.dev/contacto.html) | Cómo escribirme |
 
 ## Cómo está hecha
@@ -23,10 +22,8 @@ Estudiante del Doble Grado en ADE e Ingeniería Informática (mención en Ingeni
 - Publicada con **GitHub Pages** desde la rama `main`, con dominio propio (archivo `CNAME`).
 
 ```
-index.html             Página principal (y fuente del CV en PDF)
+index.html             Página principal
 proyectos.html         Proyectos
-blog.html              Índice del blog
-nota-github-pages.html Entrada: cómo publiqué la web
 contacto.html          Contacto
 style.css              Estilos de la web y de impresión
 CV_Alicia_Ruiz_Gomez.pdf  CV descargable
@@ -37,15 +34,9 @@ CNAME                  Dominio propio
 
 Basta con abrir `index.html` en el navegador. No hace falta instalar nada.
 
-## Regenerar el CV en PDF
+## Actualizar el CV en PDF
 
-El PDF sale de `index.html`: `style.css` tiene estilos de impresión (`@media print`) que ocultan la navegación y las ilustraciones y ajustan todo a una página A4. Para regenerarlo con Chrome (PowerShell, desde la carpeta del repo):
-
-```powershell
-& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="$PWD\CV_Alicia_Ruiz_Gomez.pdf" "file:///$($PWD -replace '\\','/')/index.html"
-```
-
-También vale abrir `index.html` en el navegador e imprimir a PDF (A4, sin encabezados ni pies de página).
+El CV descargable es un documento aparte: para cambiarlo, sustituye `CV_Alicia_Ruiz_Gomez.pdf` por la versión nueva con el mismo nombre y revisa que los datos coincidan con los de `index.html`.
 
 ## Contacto
 

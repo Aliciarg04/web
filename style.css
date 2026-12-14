@@ -79,8 +79,6 @@ ul{margin:.3rem 0 .6rem;padding-left:1.2rem} li{margin-bottom:.35rem} li::marker
 .sticky li{margin:0}
 dl{margin:.6rem 0 1rem;display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;font-size:.93rem}
 dt{color:var(--pink-deep);font-family:var(--mono);font-weight:700;font-size:.8rem;padding-top:.1rem} dd{margin:0}
-.posts{list-style:none;padding:0;margin:0} .posts li{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;align-items:center;padding:.6rem 0;border-bottom:2px dotted var(--line);margin:0}
-code{font-family:var(--mono);background:var(--bg);border:1.5px solid var(--mint);border-radius:6px;padding:0 .35rem;font-size:.86em}
 .note{color:var(--ink-soft);font-size:.9rem}
 .page-h{margin:.5rem 0 1.6rem}.page-h h1{font-size:clamp(2.4rem,8vw,3.4rem)}
 .print-only{display:none}
@@ -121,3 +119,4 @@ footer svg{color:var(--pink-mid);vertical-align:-.15em}
 }
 @media print{p,li{line-height:1.5}}
 @page{size:A4;margin:10mm 13mm}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:.05rem} dd{margin-bottom:.55rem;overflow-wrap:anywhere}}
