@@ -36,7 +36,16 @@ Basta con abrir `index.html` en el navegador. No hace falta instalar nada.
 
 ## Actualizar el CV en PDF
 
-El CV descargable es un documento aparte: para cambiarlo, sustituye `CV_Alicia_Ruiz_Gomez.pdf` por la versión nueva con el mismo nombre y revisa que los datos coincidan con los de `index.html`.
+Hay dos formatos:
+
+- **General** (el que se descarga desde la web): una columna y texto lineal, pensado para los filtros automáticos de CV. Es un documento aparte; para cambiarlo, sustituye `CV_Alicia_Ruiz_Gomez.pdf` por la versión nueva con el mismo nombre.
+- **Con el estilo de la web**: sale de `index.html`, porque `style.css` tiene estilos de impresión (`@media print`) que ocultan la navegación y las ilustraciones y lo ajustan a una página A4. Se genera con Chrome (PowerShell, desde la carpeta del repo):
+
+```powershell
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="$PWD\..\cv\cv-estilo-web.pdf" "file:///$($PWD -replace '\\','/')/index.html"
+```
+
+Si cambias un dato, cámbialo en los dos.
 
 ## Contacto
 

@@ -117,6 +117,6 @@ footer svg{color:var(--pink-mid);vertical-align:-.15em}
   #skills h2{grid-column:1/-1}
   #skills .chips-t,#skills .chips{margin:0}
 }
-@media print{p,li{line-height:1.5}}
+@media print{p,li{line-height:1.5} *{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0,"calt" 0}}
 @page{size:A4;margin:10mm 13mm}
 @media(max-width:560px){dl{grid-template-columns:1fr;gap:.05rem} dd{margin-bottom:.55rem;overflow-wrap:anywhere}}
